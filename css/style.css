@@ -1,0 +1,17 @@
+/* Make the page and map fill the whole browser window */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+/* Popup text styling */
+.leaflet-popup-content {
+  font-size: 14px;
+  line-height: 1.4;
+}
